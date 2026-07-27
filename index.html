@@ -811,7 +811,7 @@
         }
 
         function checkTimeLimit() {
-            const targetDate = new Date('2026-07-27T00:00:00'); 
+            const targetDate = new Date('2026-08-30T00:00:00'); 
             const now = new Date();
             if (now >= targetDate) {
                 document.getElementById('starHoldBtn').classList.add('expired');
@@ -822,7 +822,7 @@
 
         function triggerStarHoldSequence() {
             const now = new Date();
-            const targetDate = new Date('2026-07-27T00:00:00');
+            const targetDate = new Date('2026-08-30T00:00:00');
             if (now >= targetDate) return;
             document.getElementById('formOverlay').classList.add('active');
         }
